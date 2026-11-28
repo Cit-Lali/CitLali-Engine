@@ -1,0 +1,15 @@
+# Local preferences, backups, and diagnostics
+wallpaper_settings.json
+CitlaliEngine-settings*.json
+installer-compat.local.ispp
+*.log
+
+# Local environments and generated artifacts
+.vscode/
+.venv/
+__pycache__/
+*.py[cod]
+/build/
+/dist/
+/release/
+/My_wallpaper.spec
